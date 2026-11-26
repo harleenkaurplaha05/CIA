@@ -1,0 +1,118 @@
+Collecting sacred
+  Downloading sacred-0.8.7-py2.py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: pyyaml in /usr/local/lib/python3.13/dist-packages (6.0.3)
+Requirement already satisfied: gym in /usr/local/lib/python3.13/dist-packages (0.25.2)
+Collecting pysc2
+  Downloading PySC2-4.0.0-py3-none-manylinux2010_x86_64.whl.metadata (2.1 kB)
+Requirement already satisfied: absl-py in /usr/local/lib/python3.13/dist-packages (2.0.0)
+Requirement already satisfied: pygame in /usr/local/lib/python3.13/dist-packages (2.6.1)
+Collecting tensorboard_logger
+  Downloading tensorboard_logger-0.1.0-py2.py3-none-any.whl.metadata (6.1 kB)
+Collecting docopt-ng<1.0,>=0.9 (from sacred)
+  Downloading docopt_ng-0.9.0-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: jsonpickle>=2.2.0 in /usr/local/lib/python3.13/dist-packages (from sacred) (4.1.4)
+Collecting munch<5.0,>=2.5 (from sacred)
+  Downloading munch-4.0.0-py2.py3-none-any.whl.metadata (5.9 kB)
+Collecting wrapt<2.0,>=1.0 (from sacred)
+  Downloading wrapt-1.17.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.4 kB)
+Requirement already satisfied: py-cpuinfo>=4.0 in /usr/local/lib/python3.13/dist-packages (from sacred) (9.0.0)
+Collecting colorama>=0.4 (from sacred)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Requirement already satisfied: packaging>=18.0 in /usr/local/lib/python3.13/dist-packages (from sacred) (26.3)
+Collecting GitPython (from sacred)
+  Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: numpy>=1.18.0 in /usr/local/lib/python3.13/dist-packages (from gym) (2.4.6)
+Requirement already satisfied: cloudpickle>=1.2.0 in /usr/local/lib/python3.13/dist-packages (from gym) (3.1.2)
+Requirement already satisfied: gym_notices>=0.0.4 in /usr/local/lib/python3.13/dist-packages (from gym) (0.1.0)
+Collecting deepdiff (from pysc2)
+  Downloading deepdiff-9.2.1-py3-none-any.whl.metadata (10 kB)
+Collecting dm-env-rpc (from pysc2)
+  Downloading dm_env_rpc-1.1.7-py3-none-any.whl.metadata (1.2 kB)
+Collecting enum34 (from pysc2)
+  Using cached enum34-1.1.10-py3-none-any.whl.metadata (1.6 kB)
+Collecting mock (from pysc2)
+  Downloading mock-5.2.0-py3-none-any.whl.metadata (3.1 kB)
+Collecting mpyq (from pysc2)
+  Downloading mpyq-0.2.5.tar.gz (8.7 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: portpicker>=1.2.0 in /usr/local/lib/python3.13/dist-packages (from pysc2) (1.6.0)
+Requirement already satisfied: protobuf>=2.6 in /usr/local/lib/python3.13/dist-packages (from pysc2) (6.33.6)
+Requirement already satisfied: requests in /usr/local/lib/python3.13/dist-packages (from pysc2) (2.32.4)
+Collecting s2clientprotocol>=4.10.1.75800.0 (from pysc2)
+  Downloading s2clientprotocol-5.0.17.98745.0-py2.py3-none-any.whl.metadata (976 bytes)
+Collecting s2protocol (from pysc2)
+  Downloading s2protocol-5.0.17.98745.0.tar.gz (77 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting sk-video (from pysc2)
+  Downloading sk_video-1.1.10-py2.py3-none-any.whl.metadata (1.0 kB)
+Requirement already satisfied: typing-extensions in /usr/local/lib/python3.13/dist-packages (from pysc2) (4.16.0)
+Requirement already satisfied: websocket-client in /usr/local/lib/python3.13/dist-packages (from pysc2) (1.9.2)
+Requirement already satisfied: six in /usr/local/lib/python3.13/dist-packages (from tensorboard_logger) (1.17.0)
+Requirement already satisfied: scipy>=0.19.1 in /usr/local/lib/python3.13/dist-packages (from tensorboard_logger) (1.16.3)
+Requirement already satisfied: pillow>=4.1.1 in /usr/local/lib/python3.13/dist-packages (from tensorboard_logger) (11.3.0)
+Requirement already satisfied: psutil in /usr/local/lib/python3.13/dist-packages (from portpicker>=1.2.0->pysc2) (5.9.5)
+Collecting cachebox<7,>=6.1.2 (from deepdiff->pysc2)
+  Downloading cachebox-6.2.11-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (8.8 kB)
+Collecting orderly-set<6,>=5.5.0 (from deepdiff->pysc2)
+  Downloading orderly_set-5.5.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting dm-env>=1.2 (from dm-env-rpc->pysc2)
+  Downloading dm_env-2.0-py3-none-any.whl.metadata (1.2 kB)
+Requirement already satisfied: googleapis-common-protos in /usr/local/lib/python3.13/dist-packages (from dm-env-rpc->pysc2) (1.76.0)
+Requirement already satisfied: grpcio in /usr/local/lib/python3.13/dist-packages (from dm-env-rpc->pysc2) (1.85.1)
+Requirement already satisfied: immutabledict in /usr/local/lib/python3.13/dist-packages (from dm-env-rpc->pysc2) (4.3.1)
+Collecting gitdb<5,>=4.0.1 (from GitPython->sacred)
+  Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->GitPython->sacred)
+  Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.13/dist-packages (from requests->pysc2) (3.4.9)
+Requirement already satisfied: idna<4,>=2.5 in /usr/local/lib/python3.13/dist-packages (from requests->pysc2) (3.20)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/local/lib/python3.13/dist-packages (from requests->pysc2) (2.5.0)
+Requirement already satisfied: certifi>=2017.4.17 in /usr/local/lib/python3.13/dist-packages (from requests->pysc2) (2026.10.23)
+Downloading sacred-0.8.7-py2.py3-none-any.whl (108 kB)
+Downloading docopt_ng-0.9.0-py3-none-any.whl (16 kB)
+Downloading munch-4.0.0-py2.py3-none-any.whl (9.9 kB)
+Downloading wrapt-1.17.3-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (88 kB)
+Downloading PySC2-4.0.0-py3-none-manylinux2010_x86_64.whl (4.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 101.2 MB/s  0:00:00
+Downloading tensorboard_logger-0.1.0-py2.py3-none-any.whl (17 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading s2clientprotocol-5.0.17.98745.0-py2.py3-none-any.whl (55 kB)
+Downloading deepdiff-9.2.1-py3-none-any.whl (201 kB)
+Downloading cachebox-6.2.11-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (514 kB)
+Downloading orderly_set-5.5.0-py3-none-any.whl (13 kB)
+Downloading dm_env_rpc-1.1.7-py3-none-any.whl (77 kB)
+Downloading dm_env-2.0-py3-none-any.whl (26 kB)
+Downloading enum34-1.1.10-py3-none-any.whl (11 kB)
+Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+Downloading mock-5.2.0-py3-none-any.whl (31 kB)
+Downloading sk_video-1.1.10-py2.py3-none-any.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 80.5 MB/s  0:00:00
+Building wheels for collected packages: mpyq, s2protocol
+  Building wheel for mpyq (pyproject.toml): started
+  Building wheel for mpyq (pyproject.toml): finished with status 'done'
+  Created wheel for mpyq: filename=mpyq-0.2.5-py3-none-any.whl size=6549 sha256=7644a9c2a1ec34546eb8e46d061c6486e33597b73259683107c20efb2d02b5a8
+  Stored in directory: /root/.cache/pip/wheels/3f/56/af/4bc2a2236279af61b791963f905cd0cb43c16f8f5750005c37
+  Building wheel for s2protocol (pyproject.toml): started
+  Building wheel for s2protocol (pyproject.toml): finished with status 'done'
+  Created wheel for s2protocol: filename=s2protocol-5.0.17.98745.0-py3-none-any.whl size=767701 sha256=c2ccff381b54f91fae306aa8be5b0b2237ebe177f4fc74998e98a48e2683a459
+  Stored in directory: /root/.cache/pip/wheels/a2/f0/f1/e3c78341d29bd9c5ef77f1e028ff388add1a5898dd770a5cd0
+Successfully built mpyq s2protocol
+Installing collected packages: mpyq, enum34, wrapt, smmap, s2protocol, s2clientprotocol, orderly-set, munch, mock, docopt-ng, dm-env, colorama, cachebox, tensorboard_logger, sk-video, gitdb, dm-env-rpc, deepdiff, pysc2, GitPython, sacred
+  Attempting uninstall: wrapt
+    Found existing installation: wrapt 2.5.2
+    Uninstalling wrapt-2.5.2:
+      Successfully uninstalled wrapt-2.5.2
+
+Successfully installed GitPython-3.2.1 cachebox-6.2.11 colorama-0.4.6 deepdiff-9.2.1 dm-env-2.0 dm-env-rpc-1.1.7 docopt-ng-0.9.0 enum34-1.1.10 gitdb-4.0.12 mock-5.2.0 mpyq-0.2.5 munch-4.0.0 orderly-set-5.5.0 pysc2-4.0.0 s2clientprotocol-5.0.17.98745.0 s2protocol-5.0.17.98745.0 sacred-0.8.7 sk-video-1.1.10 smmap-5.0.3 tensorboard_logger-0.1.0 wrapt-1.17.3

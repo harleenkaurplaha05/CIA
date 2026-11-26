@@ -1,0 +1,26 @@
+/usr/local/lib/python3.13/dist-packages/sacred/dependencies.py:11: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[DEBUG 22:45:00] git.cmd Popen(['git', 'version'], cwd=/content/CIA, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.cmd Popen(['git', 'version'], cwd=/content/CIA, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.util sys.platform='linux', git_executable='git'
+[DEBUG 22:45:00] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/content/CIA, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/content/CIA, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/content/CIA, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.util sys.platform='linux', git_executable='git'
+[DEBUG 22:45:00] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/content/CIA, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/content/CIA, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/content/CIA, stdin=<valid stream>, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.util sys.platform='linux', git_executable='git'
+[DEBUG 22:45:00] git.cmd Popen(['git', 'diff', '--cached', '--abbrev=40', '--full-index', '--raw'], cwd=/content/CIA, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.cmd Popen(['git', 'diff', '--abbrev=40', '--full-index', '--raw'], cwd=/content/CIA, stdin=None, shell=False, universal_newlines=False)
+[DEBUG 22:45:00] git.cmd Popen(['git', 'cat-file', '--batch-check'], cwd=/content/CIA, stdin=<valid stream>, shell=False, universal_newlines=False)
+Traceback (most recent call last):
+  File "/content/CIA/src/main.py", line 87, in <module>
+    config_dict = recursive_dict_update(config_dict, env_config)
+  File "/content/CIA/src/main.py", line 57, in recursive_dict_update
+    if isinstance(v, collections.Mapping):
+                     ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'collections' has no attribute 'Mapping'

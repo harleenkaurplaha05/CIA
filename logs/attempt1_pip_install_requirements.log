@@ -1,0 +1,53 @@
+Collecting absl-py==1.2.0 (from -r requirements.txt (line 1))
+  Downloading absl_py-1.2.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting charset-normalizer==2.1.0 (from -r requirements.txt (line 2))
+  Downloading charset_normalizer-2.1.0-py3-none-any.whl.metadata (11 kB)
+Collecting cloudpickle==1.6.0 (from -r requirements.txt (line 3))
+  Downloading cloudpickle-1.6.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting colorama==0.4.5 (from -r requirements.txt (line 4))
+  Downloading colorama-0.4.5-py2.py3-none-any.whl.metadata (15 kB)
+Collecting deepdiff==5.8.1 (from -r requirements.txt (line 5))
+  Downloading deepdiff-5.8.1-py3-none-any.whl.metadata (16 kB)
+Collecting dm-env==1.5 (from -r requirements.txt (line 6))
+  Downloading dm_env-1.5-py3-none-any.whl.metadata (889 bytes)
+Collecting dm-env-rpc==1.1.3 (from -r requirements.txt (line 7))
+  Downloading dm_env_rpc-1.1.3-py3-none-any.whl.metadata (1.1 kB)
+Collecting dm-tree==0.1.7 (from -r requirements.txt (line 8))
+  Downloading dm-tree-0.1.7.tar.gz (35 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting docopt==0.6.2 (from -r requirements.txt (line 9))
+  Downloading docopt-0.6.2.tar.gz (25 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting enum34==1.1.10 (from -r requirements.txt (line 10))
+  Downloading enum34-1.1.10-py3-none-any.whl.metadata (1.6 kB)
+Collecting gitdb==4.0.9 (from -r requirements.txt (line 11))
+  Downloading gitdb-4.0.9-py3-none-any.whl.metadata (998 bytes)
+Collecting GitPython==3.1.27 (from -r requirements.txt (line 12))
+  Downloading GitPython-3.1.27-py3-none-any.whl.metadata (1.3 kB)
+Collecting googleapis-common-protos==1.56.4 (from -r requirements.txt (line 13))
+  Downloading googleapis_common_protos-1.56.4-py2.py3-none-any.whl.metadata (1.3 kB)
+Collecting grpcio==1.48.0 (from -r requirements.txt (line 14))
+  Downloading grpcio-1.48.0.tar.gz (22.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 22.0/22.0 MB 96.4 MB/s  0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  error: subprocess-exited-with-error
+  
+  × Getting requirements to build wheel did not run successfully.
+  │ exit code: 1
+  ╰─> No available output.
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  Getting requirements to build wheel: finished with status 'error'
+ERROR: Failed to build 'grpcio' when getting requirements to build wheel

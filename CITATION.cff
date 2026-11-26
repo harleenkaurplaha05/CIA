@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite it as below, and cite the original paper."
+title: "Reproduction of CIA: Contrastive Identity-Aware Learning for Multi-Agent Value Decomposition (Turn game)"
+type: software
+authors:
+  - family-names: "Plaha"
+    given-names: "Harleen Kaur"
+    orcid: "https://orcid.org/0009-0003-1755-0391"
+version: 1.0.0
+date-released: "2026-11-27"
+repository-code: "https://github.com/harleenkaurplaha05/CIA"
+license: Apache-2.0
+references:
+  - type: conference-paper
+    title: "Contrastive Identity-Aware Learning for Multi-Agent Value Decomposition"
+    authors:
+      - family-names: "Liu"
+        given-names: "Shunyu"
+      - family-names: "Zhou"
+        given-names: "Yihe"
+      - family-names: "Song"
+        given-names: "Jie"
+      - family-names: "Zheng"
+        given-names: "Tongya"
+      - family-names: "Chen"
+        given-names: "Kaixuan"
+      - family-names: "Zhu"
+        given-names: "Tongtian"
+      - family-names: "Feng"
+        given-names: "Zunlei"
+      - family-names: "Song"
+        given-names: "Mingli"
+    collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+    volume: 37
+    issue: 10
+    start: 11595
+    end: 11603
+    year: 2023
+    doi: "10.1609/aaai.v37i10.26370"
+    repository-code: "https://github.com/liushunyu/CIA"
