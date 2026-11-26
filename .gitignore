@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results/tb_logs/
+results/models/
+fig1_color.png
