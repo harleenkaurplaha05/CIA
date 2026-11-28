@@ -94,3 +94,10 @@ Outcome: **runs**. QMIX trains on the Turn game. Only deprecation warnings remai
   (14.2 at the single 0.49M evaluation), mostly because seed 3 is much lower than seeds 1 and 2.
 * The paper's main result (QMIX (CIA) about 74 vs QMIX about 38 at 2M steps) was not re-run
   because it needs about 4x more compute than free Colab allowed in one session.
+
+## Fresh-clone test of the README (28 November 2026)
+In a new folder (/content/fresh) on the same Colab CPU runtime, following only README.md:
+* git clone, then pip install -r requirements.txt: exit code 0.
+* Quick check (How to run, step 1, 20k steps): finished in 1 min 29 s ("Finished Training").
+* python collect_results.py 500000 and python make_figure.py: ran on the committed results and wrote fig1.pdf.
+No changes were needed.
