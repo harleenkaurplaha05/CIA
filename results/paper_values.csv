@@ -1,0 +1,7 @@
+method,t_env,paper_test_return,source
+QMIX,250000,-5,"Read by eye from Fig. 4(b) of Liu et al. AAAI 2023 (mean of 5 seeds); uncertainty about +/-3"
+QMIX (CIA),250000,-6,"Read by eye from Fig. 4(b) of Liu et al. AAAI 2023 (mean of 5 seeds); uncertainty about +/-3"
+QMIX,500000,-7,"Read by eye from Fig. 4(b) of Liu et al. AAAI 2023 (mean of 5 seeds); uncertainty about +/-3"
+QMIX (CIA),500000,2,"Read by eye from Fig. 4(b) of Liu et al. AAAI 2023 (mean of 5 seeds); uncertainty about +/-3"
+QMIX,2000000,38,"Read by eye from Fig. 4(b) of Liu et al. AAAI 2023 (mean of 5 seeds); not re-run (beyond compute budget)"
+QMIX (CIA),2000000,74,"Read by eye from Fig. 4(b) of Liu et al. AAAI 2023 (mean of 5 seeds); not re-run (beyond compute budget)"

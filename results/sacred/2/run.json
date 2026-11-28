@@ -1,0 +1,103 @@
+{
+  "artifacts": [],
+  "command": "my_main",
+  "experiment": {
+    "base_dir": "/content/CIA/src",
+    "dependencies": [
+      "numpy==2.4.6",
+      "pyyaml==6.0.3",
+      "sacred==0.8.7"
+    ],
+    "mainfile": "main.py",
+    "name": "pymarl",
+    "repositories": [
+      {
+        "commit": "562a5e1380d7be93540000436387fa605e669a71",
+        "dirty": false,
+        "url": "https://github.com/harleenkaurplaha05/CIA.git"
+      },
+      {
+        "commit": "562a5e1380d7be93540000436387fa605e669a71",
+        "dirty": false,
+        "url": "https://github.com/harleenkaurplaha05/CIA.git"
+      },
+      {
+        "commit": "562a5e1380d7be93540000436387fa605e669a71",
+        "dirty": false,
+        "url": "https://github.com/harleenkaurplaha05/CIA.git"
+      }
+    ],
+    "sources": [
+      [
+        "main.py",
+        "_sources/main_1a4761a20df5ef2895501e68209f756b.py"
+      ],
+      [
+        "run.py",
+        "_sources/run_411907f7ad8c3a9147f3e5170b0a5dbc.py"
+      ],
+      [
+        "utils/logging.py",
+        "_sources/logging_aa14e56e60b01dd7a9ddb8e6cdf36b85.py"
+      ]
+    ]
+  },
+  "heartbeat": "2026-11-28T11:19:42.834245",
+  "host": {
+    "ENV": {},
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+    "hostname": "2637dd7f3d51",
+    "os": [
+      "Linux",
+      "Linux-6.6.159+-x86_64-with-glibc2.39"
+    ],
+    "python_version": "3.13.18"
+  },
+  "meta": {
+    "command": "my_main",
+    "config_updates": {
+      "env_args": {
+        "map_name": "turn"
+      },
+      "seed": 1,
+      "t_max": 500000,
+      "use_cuda": false
+    },
+    "named_configs": [],
+    "options": {
+      "--beat-interval": null,
+      "--capture": null,
+      "--comment": null,
+      "--debug": false,
+      "--enforce_clean": false,
+      "--file_storage": null,
+      "--force": false,
+      "--help": false,
+      "--id": null,
+      "--loglevel": null,
+      "--mongo_db": null,
+      "--name": null,
+      "--pdb": false,
+      "--print-config": false,
+      "--priority": null,
+      "--queue": false,
+      "--s3": null,
+      "--sql": null,
+      "--tiny_db": null,
+      "--unobserved": false,
+      "COMMAND": null,
+      "UPDATE": [
+        "env_args.map_name=turn",
+        "seed=1",
+        "t_max=500000",
+        "use_cuda=False"
+      ],
+      "help": false,
+      "with": true
+    }
+  },
+  "resources": [],
+  "result": null,
+  "start_time": "2026-11-28T08:29:15.793136",
+  "status": "RUNNING"
+}

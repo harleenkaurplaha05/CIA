@@ -1,0 +1,7 @@
+metric,paper,mine_mean,mine_std,diff_abs,diff_pct
+"Test return, QMIX, 0.25M",-5.0,-9.31,7.91,-4.31,-86.2
+"Test return, QMIX, 0.49M (last eval)",-7.0,-5.56,6.16,1.44,20.5
+"Test return, QMIX, 0.45-0.49M (mean of 5 evals)",-7.0,-3.5,3.25,3.5,50.1
+"Test return, QMIX (CIA), 0.25M",-6.0,-10.73,4.38,-4.73,-78.8
+"Test return, QMIX (CIA), 0.49M (last eval)",2.0,-0.73,14.18,-2.73,-136.5
+"Test return, QMIX (CIA), 0.45-0.49M (mean of 5 evals)",2.0,3.02,8.5,1.02,51.1

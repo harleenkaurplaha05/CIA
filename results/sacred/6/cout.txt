@@ -1,0 +1,485 @@
+/usr/local/lib/python3.13/dist-packages/sacred/run.py:320: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  self.start_time = datetime.datetime.utcnow()
+[INFO 08:29:15] pymarl Running command 'my_main'
+[INFO 08:29:15] pymarl Started run with ID "6"
+[DEBUG 08:29:15] pymarl Starting Heartbeat
+[DEBUG 08:29:15] my_main Started
+[INFO 08:29:15] my_main Experiment Parameters:
+[INFO 08:29:15] my_main 
+
+{   'action_selector': 'epsilon_greedy',
+    'agent': 'rnn',
+    'agent_output_type': 'q',
+    'alpha': 0.02,
+    'batch_size': 32,
+    'batch_size_run': 1,
+    'buffer_cpu_only': True,
+    'buffer_size': 5000,
+    'checkpoint_path': '',
+    'critic_lr': 0.0005,
+    'double_q': True,
+    'env': 'turn',
+    'env_args': {   'is_token': False,
+                    'map_name': 'turn',
+                    'seed': 1,
+                    'time_limit': 100},
+    'epsilon_anneal_time': 50000,
+    'epsilon_finish': 0.05,
+    'epsilon_start': 1.0,
+    'evaluate': False,
+    'gamma': 0.99,
+    'grad_norm_clip': 10,
+    'hypernet_embed': 64,
+    'hypernet_layers': 2,
+    'label': 'default_label',
+    'learner': 'cia_q_learner',
+    'learner_log_interval': 10000,
+    'load_step': 0,
+    'local_results_path': 'results',
+    'log_interval': 10000,
+    'lr': 0.0005,
+    'mac': 'basic_mac',
+    'mixer': 'grad_qmix',
+    'mixing_embed_dim': 32,
+    'name': 'cia_grad_qmix_turn',
+    'obs_agent_id': True,
+    'obs_last_action': True,
+    'optim_alpha': 0.99,
+    'optim_eps': 1e-05,
+    'optimizer': 'rmsprop',
+    'repeat_id': 1,
+    'rnn_hidden_dim': 64,
+    'runner': 'episode',
+    'runner_log_interval': 10000,
+    'save_model': False,
+    'save_model_interval': 2000000,
+    'save_replay': False,
+    'seed': 1,
+    't_max': 500000,
+    'target_update_interval': 200,
+    'test_greedy': True,
+    'test_interval': 10000,
+    'test_nepisode': 32,
+    'use_cuda': False,
+    'use_tensorboard': True}
+
+/usr/local/lib/python3.13/dist-packages/tensorboard_logger/tensorboard_logger.py:12: DeprecationWarning: scipy.misc is deprecated and will be removed in 2.0.0
+  import scipy.misc
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795854558.238717    4336 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1795854558.759882    4336 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+[DEBUG 08:29:27] tensorflow Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+[DEBUG 08:29:30] h5py._conv Creating converter from 7 to 5
+[DEBUG 08:29:30] h5py._conv Creating converter from 5 to 7
+[DEBUG 08:29:30] h5py._conv Creating converter from 7 to 5
+[DEBUG 08:29:30] h5py._conv Creating converter from 5 to 7
+[DEBUG 08:29:35] jax._src.path etils.epath found. Using etils.epath for file I/O.
+/usr/local/lib/python3.13/dist-packages/sacred/run.py:345: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  beat_time = datetime.datetime.utcnow()
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795854581.324577    4336 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+[DEBUG 08:29:42] matplotlib matplotlib data path: /usr/local/lib/python3.13/dist-packages/matplotlib/mpl-data
+/usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+/usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/usr/local/lib/python3.13/dist-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+[DEBUG 08:29:42] matplotlib CONFIGDIR=/root/.config/matplotlib
+[DEBUG 08:29:43] matplotlib interactive is False
+[DEBUG 08:29:43] matplotlib platform is linux
+[DEBUG 08:29:43] matplotlib CACHEDIR=/root/.cache/matplotlib
+[DEBUG 08:29:43] matplotlib.font_manager Using fontManager instance from /root/.cache/matplotlib/fontlist-v390.json
+/usr/local/lib/python3.13/dist-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+[WARNING 08:29:44] matplotlib.style.core In /usr/local/lib/python3.13/dist-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+[WARNING 08:29:44] matplotlib.style.core In /usr/local/lib/python3.13/dist-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+/usr/local/lib/python3.13/dist-packages/sacred/run.py:345: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  beat_time = datetime.datetime.utcnow()
+/usr/local/lib/python3.13/dist-packages/sacred/run.py:345: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  beat_time = datetime.datetime.utcnow()
+[INFO 08:30:25] my_main Beginning training for 500000 timesteps
+/content/CIA/src/components/episode_buffer.py:93: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  target["filled"][slices] = 1
+/content/CIA/src/components/episode_buffer.py:104: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  self._check_safe_view(v, target[k][_slices])
+/content/CIA/src/components/episode_buffer.py:105: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  target[k][_slices] = v.view_as(target[k][_slices])
+/content/CIA/src/components/episode_buffer.py:103: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  v = th.tensor(v, dtype=dtype, device=self.device)
+/content/CIA/src/components/episode_buffer.py:109: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  v = target[k][_slices]
+/content/CIA/src/components/episode_buffer.py:112: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  target[new_k][_slices] = v.view_as(target[new_k][_slices])
+[INFO 08:30:25] my_main t_env: 100 / 500000
+[INFO 08:30:25] my_main Estimated time left: 30 seconds. Time passed: 0 seconds
+/content/CIA/src/components/episode_buffer.py:151: UserWarning: Using a non-tuple sequence for multidimensional indexing is deprecated and will be changed in pytorch 2.9; use x[tuple(seq)] instead of x[seq]. In pytorch 2.9 this will be interpreted as tensor index, x[torch.tensor(seq)], which will result either in an error or a different result (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/python_variable_indexing.cpp:356.)
+  new_data.transition_data[k] = v[item]
+[INFO 08:33:32] my_main Recent Stats | t_env:      10000 | Episode:      100
+ep_length_mean:          100.0000	epsilon:                   1.0000	grad_norm:                 2.5608	loss:                      1.5776
+q_taken_mean:             -0.0606	return_mean:             -81.0000	return_std:                0.0000	target_mean:              -0.4815
+td_error_abs:              0.9632	test_ep_length_mean:     100.0000	test_return_mean:        -81.7500	test_return_std:          38.0780
+
+[INFO 08:33:34] my_main t_env: 10100 / 500000
+[INFO 08:33:34] my_main Estimated time left: 2 hours, 34 minutes, 9 seconds. Time passed: 3 minutes, 9 seconds
+[INFO 08:37:20] my_main Recent Stats | t_env:      20000 | Episode:      200
+ep_length_mean:          100.0000	epsilon:                   0.8100	grad_norm:                 1.5802	loss:                      0.8707
+q_taken_mean:             -0.2522	return_mean:             -82.6950	return_std:                5.0759	target_mean:              -0.4552
+td_error_abs:              0.6075	test_ep_length_mean:     100.0000	test_return_mean:        -42.4375	test_return_std:          27.7387
+
+[INFO 08:37:22] my_main Updated target network
+[INFO 08:37:22] my_main t_env: 20100 / 500000
+[INFO 08:37:22] my_main Estimated time left: 3 hours, 1 minutes, 58 seconds. Time passed: 6 minutes, 56 seconds
+[INFO 08:41:08] my_main Recent Stats | t_env:      30000 | Episode:      300
+ep_length_mean:          100.0000	epsilon:                   0.6200	grad_norm:                 1.7407	loss:                      0.9375
+q_taken_mean:             -0.3296	return_mean:             -77.4333	return_std:                7.8401	target_mean:              -0.4713
+td_error_abs:              0.5844	test_ep_length_mean:     100.0000	test_return_mean:        -28.6042	test_return_std:          24.5797
+
+[INFO 08:41:10] my_main t_env: 30100 / 500000
+[INFO 08:41:10] my_main Estimated time left: 2 hours, 58 minutes, 55 seconds. Time passed: 10 minutes, 45 seconds
+[INFO 08:44:59] my_main Recent Stats | t_env:      40000 | Episode:      400
+ep_length_mean:          100.0000	epsilon:                   0.4300	grad_norm:                 2.4415	loss:                      0.8420
+q_taken_mean:             -0.3504	return_mean:             -72.1375	return_std:               10.8570	target_mean:              -0.4762
+td_error_abs:              0.5570	test_ep_length_mean:     100.0000	test_return_mean:        -29.9297	test_return_std:          25.0188
+
+[INFO 08:45:00] my_main Updated target network
+[INFO 08:45:00] my_main t_env: 40100 / 500000
+[INFO 08:45:00] my_main Estimated time left: 2 hours, 56 minutes, 24 seconds. Time passed: 14 minutes, 35 seconds
+[INFO 08:48:48] my_main Recent Stats | t_env:      50000 | Episode:      500
+ep_length_mean:          100.0000	epsilon:                   0.2400	grad_norm:                 4.6909	loss:                      1.0769
+q_taken_mean:             -0.2882	return_mean:             -66.8260	return_std:               14.2161	target_mean:              -0.4274
+td_error_abs:              0.6264	test_ep_length_mean:     100.0000	test_return_mean:        -26.1062	test_return_std:          26.5032
+
+[INFO 08:48:49] my_main t_env: 50100 / 500000
+[INFO 08:48:49] my_main Estimated time left: 2 hours, 51 minutes, 56 seconds. Time passed: 18 minutes, 24 seconds
+[INFO 08:52:34] my_main Recent Stats | t_env:      60000 | Episode:      600
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 4.5682	loss:                      1.0225
+q_taken_mean:             -0.3343	return_mean:             -60.8540	return_std:               21.0938	target_mean:              -0.3902
+td_error_abs:              0.5620	test_ep_length_mean:     100.0000	test_return_mean:        -21.6687	test_return_std:          25.8795
+
+[INFO 08:52:37] my_main Updated target network
+[INFO 08:52:37] my_main t_env: 60100 / 500000
+[INFO 08:52:37] my_main Estimated time left: 2 hours, 46 minutes, 37 seconds. Time passed: 22 minutes, 12 seconds
+[INFO 08:56:20] my_main Recent Stats | t_env:      70000 | Episode:      700
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 6.7297	loss:                      1.3008
+q_taken_mean:             -0.2318	return_mean:             -53.0420	return_std:               26.4875	target_mean:              -0.3113
+td_error_abs:              0.6651	test_ep_length_mean:     100.0000	test_return_mean:        -21.8188	test_return_std:          25.6806
+
+[INFO 08:56:22] my_main t_env: 70100 / 500000
+[INFO 08:56:22] my_main Estimated time left: 2 hours, 41 minutes, 11 seconds. Time passed: 25 minutes, 57 seconds
+[INFO 09:00:09] my_main Recent Stats | t_env:      80000 | Episode:      800
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 7.5169	loss:                      1.3559
+q_taken_mean:             -0.2061	return_mean:             -50.9760	return_std:               31.3256	target_mean:              -0.2956
+td_error_abs:              0.7016	test_ep_length_mean:     100.0000	test_return_mean:        -35.0938	test_return_std:          28.3084
+
+[INFO 09:00:10] my_main Updated target network
+[INFO 09:00:10] my_main t_env: 80100 / 500000
+[INFO 09:00:10] my_main Estimated time left: 2 hours, 39 minutes, 49 seconds. Time passed: 29 minutes, 45 seconds
+[INFO 09:03:58] my_main Recent Stats | t_env:      90000 | Episode:      900
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 9.7303	loss:                      1.6818
+q_taken_mean:             -0.1823	return_mean:             -50.5280	return_std:               33.6101	target_mean:              -0.2239
+td_error_abs:              0.7623	test_ep_length_mean:     100.0000	test_return_mean:        -37.6063	test_return_std:          29.3616
+
+[INFO 09:04:00] my_main t_env: 90100 / 500000
+[INFO 09:04:00] my_main Estimated time left: 2 hours, 37 minutes, 2 seconds. Time passed: 33 minutes, 35 seconds
+[INFO 09:07:42] my_main Recent Stats | t_env:     100000 | Episode:     1000
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 9.0407	loss:                      1.7040
+q_taken_mean:             -0.2651	return_mean:             -53.0320	return_std:               33.2269	target_mean:              -0.2504
+td_error_abs:              0.7349	test_ep_length_mean:     100.0000	test_return_mean:        -48.4625	test_return_std:          31.5133
+
+[INFO 09:07:44] my_main Updated target network
+[INFO 09:07:44] my_main t_env: 100100 / 500000
+[INFO 09:07:44] my_main Estimated time left: 2 hours, 29 minutes, 24 seconds. Time passed: 37 minutes, 19 seconds
+[INFO 09:11:29] my_main Recent Stats | t_env:     110000 | Episode:     1100
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                12.2404	loss:                      1.8326
+q_taken_mean:             -0.1940	return_mean:             -52.3280	return_std:               33.2464	target_mean:              -0.2142
+td_error_abs:              0.7817	test_ep_length_mean:     100.0000	test_return_mean:        -50.4937	test_return_std:          30.6490
+
+[INFO 09:11:30] my_main t_env: 110100 / 500000
+[INFO 09:11:30] my_main Estimated time left: 2 hours, 26 minutes, 56 seconds. Time passed: 41 minutes, 5 seconds
+[INFO 09:15:18] my_main Recent Stats | t_env:     120000 | Episode:     1200
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                11.2883	loss:                      2.0332
+q_taken_mean:             -0.2516	return_mean:             -53.4660	return_std:               32.2301	target_mean:              -0.2597
+td_error_abs:              0.8104	test_ep_length_mean:     100.0000	test_return_mean:        -61.8687	test_return_std:          32.4592
+
+[INFO 09:15:20] my_main Updated target network
+[INFO 09:15:20] my_main t_env: 120100 / 500000
+[INFO 09:15:20] my_main Estimated time left: 2 hours, 25 minutes, 35 seconds. Time passed: 44 minutes, 55 seconds
+[INFO 09:19:06] my_main Recent Stats | t_env:     130000 | Episode:     1300
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                12.0180	loss:                      2.3037
+q_taken_mean:             -0.2038	return_mean:             -52.3160	return_std:               30.3963	target_mean:              -0.1788
+td_error_abs:              0.8287	test_ep_length_mean:     100.0000	test_return_mean:        -54.8875	test_return_std:          31.6461
+
+[INFO 09:19:08] my_main t_env: 130100 / 500000
+[INFO 09:19:08] my_main Estimated time left: 2 hours, 20 minutes, 20 seconds. Time passed: 48 minutes, 43 seconds
+[INFO 09:22:54] my_main Recent Stats | t_env:     140000 | Episode:     1400
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                10.8014	loss:                      2.3653
+q_taken_mean:             -0.2548	return_mean:             -50.6500	return_std:               29.1667	target_mean:              -0.2403
+td_error_abs:              0.8300	test_ep_length_mean:     100.0000	test_return_mean:        -52.7812	test_return_std:          28.8279
+
+[INFO 09:22:57] my_main Updated target network
+[INFO 09:22:57] my_main t_env: 140100 / 500000
+[INFO 09:22:57] my_main Estimated time left: 2 hours, 17 minutes, 45 seconds. Time passed: 52 minutes, 32 seconds
+[INFO 09:26:43] my_main Recent Stats | t_env:     150000 | Episode:     1500
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                11.1144	loss:                      2.4757
+q_taken_mean:             -0.2345	return_mean:             -47.6100	return_std:               28.9665	target_mean:              -0.2127
+td_error_abs:              0.8392	test_ep_length_mean:     100.0000	test_return_mean:        -51.9688	test_return_std:          24.8626
+
+[INFO 09:26:45] my_main t_env: 150100 / 500000
+[INFO 09:26:45] my_main Estimated time left: 2 hours, 12 minutes, 52 seconds. Time passed: 56 minutes, 20 seconds
+[INFO 09:30:33] my_main Recent Stats | t_env:     160000 | Episode:     1600
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 8.6703	loss:                      2.8176
+q_taken_mean:             -0.1928	return_mean:             -47.7680	return_std:               27.1437	target_mean:              -0.1397
+td_error_abs:              0.8676	test_ep_length_mean:     100.0000	test_return_mean:        -45.1500	test_return_std:          23.3207
+
+[INFO 09:30:34] my_main Updated target network
+[INFO 09:30:34] my_main t_env: 160100 / 500000
+[INFO 09:30:34] my_main Estimated time left: 2 hours, 9 minutes, 33 seconds. Time passed: 1 hours, 9 seconds
+[INFO 09:34:19] my_main Recent Stats | t_env:     170000 | Episode:     1700
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                10.8024	loss:                      2.9749
+q_taken_mean:             -0.2001	return_mean:             -45.8560	return_std:               25.8836	target_mean:              -0.1728
+td_error_abs:              0.8923	test_ep_length_mean:     100.0000	test_return_mean:        -39.7875	test_return_std:          24.1382
+
+[INFO 09:34:21] my_main t_env: 170100 / 500000
+[INFO 09:34:21] my_main Estimated time left: 2 hours, 4 minutes, 49 seconds. Time passed: 1 hours, 3 minutes, 56 seconds
+[INFO 09:38:06] my_main Recent Stats | t_env:     180000 | Episode:     1800
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                10.3921	loss:                      3.0497
+q_taken_mean:             -0.1563	return_mean:             -42.7360	return_std:               25.1098	target_mean:              -0.1481
+td_error_abs:              0.9236	test_ep_length_mean:     100.0000	test_return_mean:        -39.1313	test_return_std:          22.1409
+
+[INFO 09:38:09] my_main Updated target network
+[INFO 09:38:09] my_main t_env: 180100 / 500000
+[INFO 09:38:09] my_main Estimated time left: 2 hours, 1 minutes, 24 seconds. Time passed: 1 hours, 7 minutes, 44 seconds
+[INFO 09:41:55] my_main Recent Stats | t_env:     190000 | Episode:     1900
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                11.2316	loss:                      3.0320
+q_taken_mean:             -0.1057	return_mean:             -39.8320	return_std:               25.1644	target_mean:              -0.1494
+td_error_abs:              0.9376	test_ep_length_mean:     100.0000	test_return_mean:        -37.6437	test_return_std:          22.7800
+
+[INFO 09:41:57] my_main t_env: 190100 / 500000
+[INFO 09:41:57] my_main Estimated time left: 1 hours, 58 minutes, 3 seconds. Time passed: 1 hours, 11 minutes, 32 seconds
+[INFO 09:45:43] my_main Recent Stats | t_env:     200000 | Episode:     2000
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 9.9277	loss:                      2.9930
+q_taken_mean:             -0.1398	return_mean:             -36.3000	return_std:               25.6614	target_mean:              -0.2021
+td_error_abs:              0.9466	test_ep_length_mean:     100.0000	test_return_mean:        -33.1938	test_return_std:          23.5084
+
+[INFO 09:45:45] my_main Updated target network
+[INFO 09:45:45] my_main t_env: 200100 / 500000
+[INFO 09:45:45] my_main Estimated time left: 1 hours, 53 minutes, 47 seconds. Time passed: 1 hours, 15 minutes, 20 seconds
+[INFO 09:49:34] my_main Recent Stats | t_env:     210000 | Episode:     2100
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                10.5889	loss:                      2.8520
+q_taken_mean:             -0.2011	return_mean:             -32.7820	return_std:               25.3732	target_mean:              -0.2779
+td_error_abs:              0.9374	test_ep_length_mean:     100.0000	test_return_mean:        -30.2625	test_return_std:          23.8138
+
+[INFO 09:49:36] my_main t_env: 210100 / 500000
+[INFO 09:49:36] my_main Estimated time left: 1 hours, 51 minutes, 47 seconds. Time passed: 1 hours, 19 minutes, 11 seconds
+[INFO 09:53:24] my_main Recent Stats | t_env:     220000 | Episode:     2200
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 8.5053	loss:                      2.7954
+q_taken_mean:             -0.1003	return_mean:             -29.9440	return_std:               25.5313	target_mean:              -0.1533
+td_error_abs:              0.9189	test_ep_length_mean:     100.0000	test_return_mean:        -25.7312	test_return_std:          24.2147
+
+[INFO 09:53:26] my_main Updated target network
+[INFO 09:53:26] my_main t_env: 220100 / 500000
+[INFO 09:53:26] my_main Estimated time left: 1 hours, 46 minutes, 58 seconds. Time passed: 1 hours, 23 minutes, 1 seconds
+[INFO 09:57:10] my_main Recent Stats | t_env:     230000 | Episode:     2300
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 9.3070	loss:                      2.8006
+q_taken_mean:             -0.0652	return_mean:             -27.6620	return_std:               26.0394	target_mean:              -0.1368
+td_error_abs:              0.9238	test_ep_length_mean:     100.0000	test_return_mean:        -25.3813	test_return_std:          26.5255
+
+[INFO 09:57:13] my_main t_env: 230100 / 500000
+[INFO 09:57:13] my_main Estimated time left: 1 hours, 42 minutes, 5 seconds. Time passed: 1 hours, 26 minutes, 48 seconds
+[INFO 10:01:01] my_main Recent Stats | t_env:     240000 | Episode:     2400
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 7.8043	loss:                      2.8954
+q_taken_mean:              0.0846	return_mean:             -25.1020	return_std:               26.4941	target_mean:               0.0348
+td_error_abs:              0.9285	test_ep_length_mean:     100.0000	test_return_mean:        -22.7500	test_return_std:          29.2245
+
+[INFO 10:01:04] my_main Updated target network
+[INFO 10:01:04] my_main t_env: 240100 / 500000
+[INFO 10:01:04] my_main Estimated time left: 1 hours, 40 minutes, 26 seconds. Time passed: 1 hours, 30 minutes, 39 seconds
+[INFO 10:04:51] my_main Recent Stats | t_env:     250000 | Episode:     2500
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                 9.9065	loss:                      3.0096
+q_taken_mean:              0.1177	return_mean:             -22.9440	return_std:               27.2181	target_mean:               0.0928
+td_error_abs:              0.9457	test_ep_length_mean:     100.0000	test_return_mean:        -16.2750	test_return_std:          28.5909
+
+[INFO 10:04:53] my_main t_env: 250100 / 500000
+[INFO 10:04:53] my_main Estimated time left: 1 hours, 35 minutes, 21 seconds. Time passed: 1 hours, 34 minutes, 28 seconds
+[INFO 10:08:40] my_main Recent Stats | t_env:     260000 | Episode:     2600
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                11.9446	loss:                      3.0635
+q_taken_mean:              0.0870	return_mean:             -20.9840	return_std:               28.5908	target_mean:               0.0549
+td_error_abs:              0.9620	test_ep_length_mean:     100.0000	test_return_mean:        -15.1750	test_return_std:          31.1297
+
+[INFO 10:08:42] my_main Updated target network
+[INFO 10:08:42] my_main t_env: 260100 / 500000
+[INFO 10:08:42] my_main Estimated time left: 1 hours, 31 minutes, 28 seconds. Time passed: 1 hours, 38 minutes, 17 seconds
+[INFO 10:12:31] my_main Recent Stats | t_env:     270000 | Episode:     2700
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                12.3680	loss:                      3.0977
+q_taken_mean:              0.0364	return_mean:             -17.9400	return_std:               29.4954	target_mean:              -0.0053
+td_error_abs:              0.9763	test_ep_length_mean:     100.0000	test_return_mean:        -15.2000	test_return_std:          31.2703
+
+[INFO 10:12:33] my_main t_env: 270100 / 500000
+[INFO 10:12:33] my_main Estimated time left: 1 hours, 28 minutes, 15 seconds. Time passed: 1 hours, 42 minutes, 7 seconds
+[INFO 10:16:16] my_main Recent Stats | t_env:     280000 | Episode:     2800
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                11.7218	loss:                      3.0633
+q_taken_mean:             -0.0261	return_mean:             -17.0000	return_std:               29.7889	target_mean:              -0.0587
+td_error_abs:              0.9663	test_ep_length_mean:     100.0000	test_return_mean:        -11.8063	test_return_std:          30.0745
+
+[INFO 10:16:19] my_main Updated target network
+[INFO 10:16:19] my_main t_env: 280100 / 500000
+[INFO 10:16:19] my_main Estimated time left: 1 hours, 22 minutes, 59 seconds. Time passed: 1 hours, 45 minutes, 54 seconds
+[INFO 10:20:07] my_main Recent Stats | t_env:     290000 | Episode:     2900
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                14.0000	loss:                      3.0318
+q_taken_mean:             -0.0468	return_mean:             -16.0580	return_std:               30.3388	target_mean:              -0.1098
+td_error_abs:              0.9942	test_ep_length_mean:     100.0000	test_return_mean:        -10.6562	test_return_std:          30.5327
+
+[INFO 10:20:10] my_main t_env: 290100 / 500000
+[INFO 10:20:10] my_main Estimated time left: 1 hours, 20 minutes, 45 seconds. Time passed: 1 hours, 49 minutes, 45 seconds
+[INFO 10:23:59] my_main Recent Stats | t_env:     300000 | Episode:     3000
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                11.6613	loss:                      3.0045
+q_taken_mean:              0.0960	return_mean:             -16.8020	return_std:               30.1351	target_mean:              -0.0055
+td_error_abs:              0.9884	test_ep_length_mean:     100.0000	test_return_mean:        -11.4187	test_return_std:          32.5664
+
+[INFO 10:24:01] my_main Updated target network
+[INFO 10:24:01] my_main t_env: 300100 / 500000
+[INFO 10:24:01] my_main Estimated time left: 1 hours, 17 minutes, 9 seconds. Time passed: 1 hours, 53 minutes, 36 seconds
+[INFO 10:27:48] my_main Recent Stats | t_env:     310000 | Episode:     3100
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                12.8910	loss:                      3.1298
+q_taken_mean:              0.1735	return_mean:             -14.8600	return_std:               29.9817	target_mean:               0.0607
+td_error_abs:              1.0150	test_ep_length_mean:     100.0000	test_return_mean:        -10.1000	test_return_std:          30.0803
+
+[INFO 10:27:50] my_main t_env: 310100 / 500000
+[INFO 10:27:50] my_main Estimated time left: 1 hours, 12 minutes, 26 seconds. Time passed: 1 hours, 57 minutes, 25 seconds
+[INFO 10:31:40] my_main Recent Stats | t_env:     320000 | Episode:     3200
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                13.5368	loss:                      3.1036
+q_taken_mean:              0.1745	return_mean:             -15.1280	return_std:               28.9090	target_mean:               0.1066
+td_error_abs:              0.9991	test_ep_length_mean:     100.0000	test_return_mean:         -9.8187	test_return_std:          28.2991
+
+[INFO 10:31:43] my_main Updated target network
+[INFO 10:31:43] my_main t_env: 320100 / 500000
+[INFO 10:31:43] my_main Estimated time left: 1 hours, 9 minutes, 42 seconds. Time passed: 2 hours, 1 minutes, 18 seconds
+[INFO 10:35:31] my_main Recent Stats | t_env:     330000 | Episode:     3300
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                15.6047	loss:                      3.1794
+q_taken_mean:              0.1439	return_mean:             -14.0520	return_std:               29.4386	target_mean:               0.0502
+td_error_abs:              1.0285	test_ep_length_mean:     100.0000	test_return_mean:         -7.8625	test_return_std:          28.1582
+
+[INFO 10:35:32] my_main t_env: 330100 / 500000
+[INFO 10:35:32] my_main Estimated time left: 1 hours, 4 minutes, 58 seconds. Time passed: 2 hours, 5 minutes, 7 seconds
+[INFO 10:39:19] my_main Recent Stats | t_env:     340000 | Episode:     3400
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                16.7066	loss:                      3.2243
+q_taken_mean:              0.0272	return_mean:             -13.8780	return_std:               29.1289	target_mean:              -0.0557
+td_error_abs:              1.0250	test_ep_length_mean:     100.0000	test_return_mean:         -7.1375	test_return_std:          27.1567
+
+[INFO 10:39:21] my_main Updated target network
+[INFO 10:39:21] my_main t_env: 340100 / 500000
+[INFO 10:39:21] my_main Estimated time left: 1 hours, 55 seconds. Time passed: 2 hours, 8 minutes, 56 seconds
+[INFO 10:43:13] my_main Recent Stats | t_env:     350000 | Episode:     3500
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                21.1520	loss:                      3.3827
+q_taken_mean:             -0.1580	return_mean:             -11.8460	return_std:               29.6316	target_mean:              -0.2485
+td_error_abs:              1.0634	test_ep_length_mean:     100.0000	test_return_mean:         -7.7313	test_return_std:          26.7926
+
+[INFO 10:43:14] my_main t_env: 350100 / 500000
+[INFO 10:43:14] my_main Estimated time left: 58 minutes, 20 seconds. Time passed: 2 hours, 12 minutes, 49 seconds
+[INFO 10:47:05] my_main Recent Stats | t_env:     360000 | Episode:     3600
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                19.9491	loss:                      3.1231
+q_taken_mean:             -0.2286	return_mean:             -10.7880	return_std:               28.6333	target_mean:              -0.3062
+td_error_abs:              1.0096	test_ep_length_mean:     100.0000	test_return_mean:         -6.6125	test_return_std:          27.6233
+
+[INFO 10:47:07] my_main Updated target network
+[INFO 10:47:07] my_main t_env: 360100 / 500000
+[INFO 10:47:07] my_main Estimated time left: 54 minutes, 7 seconds. Time passed: 2 hours, 16 minutes, 42 seconds
+[INFO 10:50:56] my_main Recent Stats | t_env:     370000 | Episode:     3700
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                19.8922	loss:                      3.1745
+q_taken_mean:             -0.2389	return_mean:              -9.1920	return_std:               29.4856	target_mean:              -0.3634
+td_error_abs:              1.0312	test_ep_length_mean:     100.0000	test_return_mean:         -2.5187	test_return_std:          29.6376
+
+[INFO 10:50:57] my_main t_env: 370100 / 500000
+[INFO 10:50:57] my_main Estimated time left: 49 minutes, 55 seconds. Time passed: 2 hours, 20 minutes, 32 seconds
+[INFO 10:54:46] my_main Recent Stats | t_env:     380000 | Episode:     3800
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                18.6182	loss:                      3.0982
+q_taken_mean:             -0.4182	return_mean:              -7.8040	return_std:               28.9232	target_mean:              -0.4841
+td_error_abs:              0.9956	test_ep_length_mean:     100.0000	test_return_mean:         -3.1812	test_return_std:          31.1816
+
+[INFO 10:54:48] my_main Updated target network
+[INFO 10:54:48] my_main t_env: 380100 / 500000
+[INFO 10:54:48] my_main Estimated time left: 46 minutes, 6 seconds. Time passed: 2 hours, 24 minutes, 23 seconds
+[INFO 10:58:36] my_main Recent Stats | t_env:     390000 | Episode:     3900
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                15.8050	loss:                      3.1012
+q_taken_mean:             -0.5460	return_mean:              -6.6200	return_std:               28.9318	target_mean:              -0.5739
+td_error_abs:              0.9863	test_ep_length_mean:     100.0000	test_return_mean:         -3.8188	test_return_std:          29.9188
+
+[INFO 10:58:38] my_main t_env: 390100 / 500000
+[INFO 10:58:38] my_main Estimated time left: 42 minutes, 9 seconds. Time passed: 2 hours, 28 minutes, 13 seconds
+[INFO 11:02:25] my_main Recent Stats | t_env:     400000 | Episode:     4000
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                15.1145	loss:                      3.0698
+q_taken_mean:             -0.5437	return_mean:              -6.5320	return_std:               28.7527	target_mean:              -0.5365
+td_error_abs:              0.9819	test_ep_length_mean:     100.0000	test_return_mean:         -1.5500	test_return_std:          29.9012
+
+[INFO 11:02:27] my_main Updated target network
+[INFO 11:02:27] my_main t_env: 400100 / 500000
+[INFO 11:02:27] my_main Estimated time left: 38 minutes, 7 seconds. Time passed: 2 hours, 32 minutes, 2 seconds
+[INFO 11:06:15] my_main Recent Stats | t_env:     410000 | Episode:     4100
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                15.7436	loss:                      3.1374
+q_taken_mean:             -0.5327	return_mean:              -6.9380	return_std:               30.5395	target_mean:              -0.5109
+td_error_abs:              0.9942	test_ep_length_mean:     100.0000	test_return_mean:         -2.3500	test_return_std:          31.2019
+
+[INFO 11:06:17] my_main t_env: 410100 / 500000
+[INFO 11:06:17] my_main Estimated time left: 34 minutes, 28 seconds. Time passed: 2 hours, 35 minutes, 52 seconds
+[INFO 11:10:07] my_main Recent Stats | t_env:     420000 | Episode:     4200
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                16.0519	loss:                      3.0932
+q_taken_mean:             -0.4330	return_mean:              -5.7080	return_std:               31.1606	target_mean:              -0.4162
+td_error_abs:              0.9858	test_ep_length_mean:     100.0000	test_return_mean:         -3.0312	test_return_std:          31.0949
+
+[INFO 11:10:09] my_main Updated target network
+[INFO 11:10:09] my_main t_env: 420100 / 500000
+[INFO 11:10:09] my_main Estimated time left: 30 minutes, 54 seconds. Time passed: 2 hours, 39 minutes, 44 seconds
+[INFO 11:13:58] my_main Recent Stats | t_env:     430000 | Episode:     4300
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                18.2914	loss:                      3.3395
+q_taken_mean:             -0.3042	return_mean:              -5.3300	return_std:               31.9999	target_mean:              -0.2934
+td_error_abs:              1.0405	test_ep_length_mean:     100.0000	test_return_mean:         -2.8875	test_return_std:          31.2509
+
+[INFO 11:14:01] my_main t_env: 430100 / 500000
+[INFO 11:14:01] my_main Estimated time left: 26 minutes, 56 seconds. Time passed: 2 hours, 43 minutes, 35 seconds
+[INFO 11:17:49] my_main Recent Stats | t_env:     440000 | Episode:     4400
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                19.9248	loss:                      3.4008
+q_taken_mean:             -0.1693	return_mean:              -4.8480	return_std:               32.0100	target_mean:              -0.1680
+td_error_abs:              1.0501	test_ep_length_mean:     100.0000	test_return_mean:         -2.3188	test_return_std:          30.8122
+
+[INFO 11:17:52] my_main Updated target network
+[INFO 11:17:52] my_main t_env: 440100 / 500000
+[INFO 11:17:52] my_main Estimated time left: 23 minutes, 5 seconds. Time passed: 2 hours, 47 minutes, 27 seconds
+[INFO 11:20:37] my_main Recent Stats | t_env:     450000 | Episode:     4500
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                19.0163	loss:                      3.4857
+q_taken_mean:             -0.0130	return_mean:              -4.4420	return_std:               32.6075	target_mean:              -0.0087
+td_error_abs:              1.0474	test_ep_length_mean:     100.0000	test_return_mean:         -0.4500	test_return_std:          31.7960
+
+[INFO 11:20:38] my_main t_env: 450100 / 500000
+[INFO 11:20:38] my_main Estimated time left: 13 minutes, 49 seconds. Time passed: 2 hours, 50 minutes, 13 seconds
+[INFO 11:22:31] my_main Recent Stats | t_env:     460000 | Episode:     4600
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                17.0073	loss:                      3.8849
+q_taken_mean:              0.0061	return_mean:              -3.0500	return_std:               33.3442	target_mean:               0.0029
+td_error_abs:              1.1017	test_ep_length_mean:     100.0000	test_return_mean:          0.5250	test_return_std:          30.9884
+
+[INFO 11:22:32] my_main Updated target network
+[INFO 11:22:32] my_main t_env: 460100 / 500000
+[INFO 11:22:32] my_main Estimated time left: 7 minutes, 35 seconds. Time passed: 2 hours, 52 minutes, 7 seconds
+[INFO 11:24:29] my_main Recent Stats | t_env:     470000 | Episode:     4700
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                18.7011	loss:                      4.0417
+q_taken_mean:             -0.1133	return_mean:              -4.1980	return_std:               34.8139	target_mean:              -0.0499
+td_error_abs:              1.1234	test_ep_length_mean:     100.0000	test_return_mean:         -0.0437	test_return_std:          31.9997
+
+[INFO 11:24:30] my_main t_env: 470100 / 500000
+[INFO 11:24:30] my_main Estimated time left: 5 minutes, 51 seconds. Time passed: 2 hours, 54 minutes, 4 seconds
+[INFO 11:26:26] my_main Recent Stats | t_env:     480000 | Episode:     4800
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                16.3539	loss:                      4.1431
+q_taken_mean:              0.1109	return_mean:              -4.1380	return_std:               35.6407	target_mean:               0.1309
+td_error_abs:              1.1390	test_ep_length_mean:     100.0000	test_return_mean:          0.7750	test_return_std:          32.5396
+
+[INFO 11:26:27] my_main Updated target network
+[INFO 11:26:27] my_main t_env: 480100 / 500000
+[INFO 11:26:27] my_main Estimated time left: 3 minutes, 53 seconds. Time passed: 2 hours, 56 minutes, 2 seconds
+[INFO 11:28:19] my_main Recent Stats | t_env:     490000 | Episode:     4900
+ep_length_mean:          100.0000	epsilon:                   0.0500	grad_norm:                17.8862	loss:                      4.2250
+q_taken_mean:              0.0564	return_mean:              -4.9760	return_std:               37.7862	target_mean:               0.1100
+td_error_abs:              1.1625	test_ep_length_mean:     100.0000	test_return_mean:          3.3062	test_return_std:          36.8529
+
+[INFO 11:28:20] my_main t_env: 490100 / 500000
+[INFO 11:28:20] my_main Estimated time left: 1 minutes, 52 seconds. Time passed: 2 hours, 57 minutes, 55 seconds
