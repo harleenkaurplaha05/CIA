@@ -1,7 +1,7 @@
 # Reproduction of CIA (AAAI 2023) on the Turn game
 
 This is a fork of the authors' repository, made for a reproduction study. The authors' original README
-is kept below as [README_original.md](README_original.md), and their licence (Apache-2.0) is unchanged.
+is kept as [README_original.md](README_original.md), and their licence (Apache-2.0) is unchanged.
 
 ## Overview
 
@@ -12,11 +12,11 @@ is kept below as [README_original.md](README_original.md), and their licence (Ap
 * **Original repository:** <https://github.com/liushunyu/CIA>
 * **Reproduced result:** Fig. 4(b) of the paper, test return of QMIX and QMIX (CIA) on the didactic
   Turn game (no StarCraft II needed).
-* **Outcome:** see [Differences from the paper](#differences-from-the-paper).
+* **Outcome:** **Partly reproduced** (details in [Differences from the paper](#differences-from-the-paper)).
 
 ## Setup
 
-Tested on Google Colab (Python 3.13, Ubuntu 24.04, 2 vCPUs). Full details are in [SETUP.md](SETUP.md).
+Tested on Google Colab (Python 3.13, Ubuntu 24.04, 2 vCPUs, no GPU needed). Full details are in [SETUP.md](SETUP.md).
 
 ```bash
 git clone https://github.com/harleenkaurplaha05/CIA.git
@@ -38,7 +38,7 @@ pip install -r requirements.txt
    ```
 
 2. Full reproduction: QMIX and QMIX (CIA), seeds 1 to 3, 500k steps each, six runs in parallel
-   (about 3 hours on free Colab):
+   (about 3 hours on free Colab; keep the Colab tab open):
 
    ```bash
    bash run_all.sh 500000
@@ -59,12 +59,33 @@ In Colab, put `!` in front of each command, or run them in a `%%bash` cell.
 * `results/sacred/<id>/`: sacred records for each run (config, metrics).
 * `results/my_results.csv`: test return of every run every 10k steps (columns
   `method, seed, t_env, test_return_mean`).
-* `results/summary.csv`: mean and standard deviation over the three seeds, with the paper values.
-* `fig1.pdf`: Figure 1 (one IEEE column wide, vector).
+* `results/summary.csv`: mean and standard deviation over the three seeds at every evaluation step.
+* `results/comparison.csv`: the comparison table below.
+* `results/paper_values.csv`: values read from the paper's Fig. 4(b).
+* `fig1.pdf`: Figure 1 (one IEEE column wide, vector) and `fig1_gray.png` (grayscale check).
 
 ## Differences from the paper
 
-RESULTS_PLACEHOLDER
+Test return on the Turn game, mean +/- standard deviation over 3 seeds (paper: 5 seeds, values read
+from Fig. 4(b) by eye, about +/-3):
+
+| Metric | Paper | This repo | Difference |
+|---|---|---|---|
+| QMIX, 0.25M steps | -5 | -9.31 +/- 7.91 | -4.31 |
+| QMIX (CIA), 0.25M steps | -6 | -10.73 +/- 4.38 | -4.73 |
+| QMIX, 0.45-0.49M steps (mean of 5 evals) | -7 | -3.50 +/- 3.25 | +3.50 |
+| QMIX (CIA), 0.45-0.49M steps (mean of 5 evals) | 2 | 3.02 +/- 8.50 | +1.02 |
+| Gap QMIX (CIA) - QMIX, 0.45-0.49M | 9 | 6.52 | -2.48 |
+
+**Outcome: partly reproduced.** At the end of our training budget QMIX (CIA) is ahead of QMIX, as in
+the paper, and both values are within the paper's range, but the gap is smaller and not
+statistically clear with 3 seeds. The paper's main numbers at 2M steps were not re-run.
+
+What we changed or reduced:
+
+* `t_max` 2,050,000 -> 500,000 (24%), 3 seeds instead of 5, because of the free-Colab compute budget.
+* The last test evaluation is at 490,100 steps (tests run every 10k steps).
+* Runs on CPU (`use_cuda=False`): the GPU was slower for these small networks.
 
 Code changes needed to run on Python 3.13 (all in `src/main.py`, details in [NOTES.md](NOTES.md)):
 

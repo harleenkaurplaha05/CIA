@@ -9,11 +9,12 @@ Target result: Fig. 4(b), learning curves of QMIX and QMIX (CIA) on the didactic
 The paper gives this result only as a plot (5 seeds, 2.05M steps), not as a table, so the
 paper values in `results/paper_values.csv` were read from the plot by eye (about +/-3 return units).
 
-All attempts below were run on Google Colab (see `SETUP.md`). Every attempt has a log in `logs/`.
+Attempts 1-5 were run on 26 November 2026 on a Colab T4 runtime; the final training runs on
+28 November 2026 on a Colab CPU runtime (see `SETUP.md`). Every attempt has a log in `logs/`.
 Failed attempts are kept on purpose.
 
 ## Attempt 1: install exactly as the README says
-Command: `pip install -r requirements.txt`
+Command: `pip install -r requirements.txt` (the authors' file, now kept as `requirements_original.txt`)
 Log: `logs/attempt1_pip_install_requirements.log`
 Outcome: **failed**. The file pins 2022 versions (`torch==1.8.1`, `numpy==1.23.2`, `grpcio==1.48.0`,
 `PyYAML==5.4.1`, ...). Colab now runs Python 3.13, and pip stops with
@@ -69,3 +70,27 @@ Outcome: **runs**. QMIX trains on the Turn game. Only deprecation warnings remai
 * `src/envs/__init__.py` imports StarCraft II even when only the Turn game is used, which pulls in
   `pysc2` and the old protobuf stubs.
 * The paper reports the Turn result only as a figure, so there is no exact number to compare with.
+
+## Final run (28 November 2026)
+* Fresh Colab CPU runtime. `git clone` of this fork, then `pip install -r requirements.txt`
+  (log: `logs/fresh_clone_pip_install.log`, exit code 0), then `bash run_all.sh 500000`.
+  This was also the test that the README instructions work from a fresh clone.
+* Started 08:29 UTC. QMIX runs finished at 11:19 UTC (2 h 50 min), QMIX (CIA) runs at 11:30 UTC
+  (3 h 01 min). Logs: `logs/qmix_turn_seed{1,2,3}.log`, `logs/cia_grad_qmix_turn_seed{1,2,3}.log`.
+* The code tests every 10k steps, so the last test evaluation is at 490,100 steps, not 500,000.
+  It is compared with the paper's value at 0.5M. Because one evaluation of 32 episodes is noisy,
+  `results/comparison.csv` also gives the mean of the last five evaluations (0.45M-0.49M) per seed.
+
+## Outcome
+**Partly reproduced.**
+* At 0.25M steps both methods are about 4-5 return units below the paper's curve
+  (QMIX -9.31 +/- 7.91 vs about -5; QMIX (CIA) -10.73 +/- 4.38 vs about -6), and, as in the paper,
+  the two methods overlap.
+* At the end of our budget (0.45M-0.49M) both are within the paper's range
+  (QMIX -3.50 +/- 3.25 vs about -7; QMIX (CIA) 3.02 +/- 8.50 vs about 2) and QMIX (CIA) is ahead
+  of QMIX by 6.5 return units, against about 9 in the paper. The direction of the paper's claim is
+  reproduced.
+* The gap is not statistically clear: with 3 seeds the standard deviation of QMIX (CIA) is 8.5
+  (14.2 at the single 0.49M evaluation), mostly because seed 3 is much lower than seeds 1 and 2.
+* The paper's main result (QMIX (CIA) about 74 vs QMIX about 38 at 2M steps) was not re-run
+  because it needs about 4x more compute than free Colab allowed in one session.
